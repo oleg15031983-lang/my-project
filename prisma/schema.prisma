@@ -1,0 +1,136 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum RelationshipType {
+  PARENT_CHILD
+  SPOUSE
+  PARTNER
+  SIBLING
+}
+
+enum EvidenceStatus {
+  CONFIRMED
+  PROBABLE
+  POSSIBLE
+  DISPUTED
+  UNVERIFIED
+}
+
+enum EventType {
+  BIRTH
+  BAPTISM
+  MARRIAGE
+  DEATH
+  BURIAL
+  RESIDENCE
+  MIGRATION
+  OTHER
+}
+
+model Person {
+  id                String             @id @default(cuid())
+  givenName         String?
+  surname           String?
+  patronymic        String?
+  displayName       String
+  sex               String?
+  notes             String?
+  createdAt         DateTime           @default(now())
+  updatedAt         DateTime           @updatedAt
+  relationshipsAsA  Relationship[]     @relation("PersonA")
+  relationshipsAsB  Relationship[]     @relation("PersonB")
+  events            Event[]
+  sources           PersonSource[]
+  nameVariants      NameVariant[]
+  @@index([surname, givenName])
+}
+
+model NameVariant {
+  id        String   @id @default(cuid())
+  value     String
+  note      String?
+  personId  String
+  person    Person   @relation(fields: [personId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
+  @@index([personId])
+}
+
+model Relationship {
+  id          String           @id @default(cuid())
+  personAId   String
+  personBId   String
+  type        RelationshipType
+  status      EvidenceStatus   @default(UNVERIFIED)
+  description String?
+  createdAt   DateTime         @default(now())
+  updatedAt   DateTime         @updatedAt
+  personA     Person           @relation("PersonA", fields: [personAId], references: [id], onDelete: Cascade)
+  personB     Person           @relation("PersonB", fields: [personBId], references: [id], onDelete: Cascade)
+  sources     RelationshipSource[]
+  @@unique([personAId, personBId, type])
+  @@index([personAId])
+  @@index([personBId])
+}
+
+model Event {
+  id          String    @id @default(cuid())
+  personId    String
+  type        EventType
+  dateText    String?
+  dateStart   DateTime?
+  dateEnd     DateTime?
+  place       String?
+  description String?
+  person      Person    @relation(fields: [personId], references: [id], onDelete: Cascade)
+  sources     EventSource[]
+  createdAt   DateTime  @default(now())
+  @@index([personId, type])
+}
+
+model Source {
+  id           String    @id @default(cuid())
+  title        String
+  citation     String?
+  repository   String?
+  archiveRef   String?
+  sourceDate   String?
+  url          String?
+  notes        String?
+  createdAt    DateTime  @default(now())
+  people       PersonSource[]
+  events       EventSource[]
+  relationships RelationshipSource[]
+}
+
+model PersonSource {
+  personId String
+  sourceId String
+  detail   String?
+  person   Person @relation(fields: [personId], references: [id], onDelete: Cascade)
+  source   Source @relation(fields: [sourceId], references: [id], onDelete: Cascade)
+  @@id([personId, sourceId])
+}
+
+model EventSource {
+  eventId  String
+  sourceId String
+  detail   String?
+  event    Event  @relation(fields: [eventId], references: [id], onDelete: Cascade)
+  source   Source @relation(fields: [sourceId], references: [id], onDelete: Cascade)
+  @@id([eventId, sourceId])
+}
+
+model RelationshipSource {
+  relationshipId String
+  sourceId       String
+  detail         String?
+  relationship   Relationship @relation(fields: [relationshipId], references: [id], onDelete: Cascade)
+  source         Source       @relation(fields: [sourceId], references: [id], onDelete: Cascade)
+  @@id([relationshipId, sourceId])
+}
