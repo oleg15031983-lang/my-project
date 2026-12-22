@@ -1,0 +1,800 @@
+0 HEAD
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+1 SOUR FAMILIO
+2 VERS 1.0.1
+2 CORP Familio.org
+1 DEST FAMILIO
+1 DATE 19 DEC 2026
+0 @I1@ INDI
+1 _UID d0e7372a-130c-43ba-b4b9-acda5cc5b971
+1 NAME нина ануфриевна /Николаева/
+2 GIVN нина ануфриевна
+2 _MARNM Николаева
+1 SEX F
+1 BIRT
+2 _UID 123d38da-337c-4d16-9953-9c97796da79c
+1 DEAT
+2 _UID f3239e6b-1b8a-444d-b437-3f4d703f191d
+1 FAMC @F13@
+0 @I2@ INDI
+1 _UID db1f98a7-7d9d-471a-b862-15695cf50e50
+1 NAME василий мартинович /Семенов/
+2 GIVN василий мартинович
+1 SEX M
+1 BIRT
+2 DATE 26 MAR 1912
+2 NOTE ГА Смоленской области (ГАСО), фонд 48, опись 6, дело 456, скан 54
+2 _UID 083a9800-bf7e-4f67-a146-be296001522b
+1 DEAT
+2 _UID 55fdd898-8918-4be2-915a-7b320e9cc2f6
+1 FAMC @F2@
+0 @I3@ INDI
+1 _UID e82ed02d-4a5d-44d0-ae83-ef6fe997d4c4
+1 NAME Иулиания яковлева /Николаева/
+2 GIVN Иулиания яковлева
+2 _MARNM Николаева
+1 SEX F
+1 BIRT
+2 _UID 58d3f051-2771-49c4-a4b4-7165cbe721aa
+1 DEAT
+2 CAUS умерла от родов
+2 DATE 26 MAY 1885
+2 _UID ea0ac162-f03d-4426-aa9e-615da59b5c96
+1 FAMS @F1@
+0 @I4@ INDI
+1 _UID 656b9a21-78c3-419a-95e1-c39200531979
+1 NAME Сафон //
+2 GIVN Сафон
+1 SEX M
+1 BIRT
+2 _UID b47b61be-5575-4091-b9bc-d59770f9d3f1
+1 DEAT
+2 _UID 7e368d18-a044-411b-b35b-52b8d7c2f037
+1 FAMS @F14@
+0 @I5@ INDI
+1 _UID 0bf9772c-5734-4839-8c2d-65d705cd9a97
+1 NAME мария //
+2 GIVN мария
+1 SEX F
+1 NOTE ГА Смоленской области (ГАСО), фонд 48, опись 6, дело 456, скан 150
+1 BIRT
+2 DATE 8 AUG 1914
+2 _UID 81acd45d-8404-43a5-a2cf-7104de54121c
+1 FAMC @F2@
+0 @I6@ INDI
+1 _UID 0af66fe7-5530-4829-b167-1d504a709a31
+1 NAME марфа данилова //
+2 GIVN марфа данилова
+1 SEX F
+1 BIRT
+2 _UID a67971c1-d7df-4d1d-97e8-bc7035c2a3e3
+1 FAMS @F2@
+0 @I7@ INDI
+1 _UID f1687129-0682-4c4d-a8a0-aa2f9fc83f42
+1 NAME любовь григорьевна /Степанова/
+2 GIVN любовь григорьевна
+2 _MARNM Степанова
+1 SEX F
+1 BIRT
+2 _UID 7e7c7de8-6bad-437a-ac33-df0d98d48e92
+1 FAMC @F8@
+0 @I8@ INDI
+1 _UID 309033f4-200a-44b3-b254-547f782a380f
+1 NAME елена григорьевна /Степанова/
+2 GIVN елена григорьевна
+2 _MARNM Степанова
+1 SEX F
+1 BIRT
+2 _UID 96f14e41-83fa-424a-9c59-429ab0ff76f1
+1 FAMC @F8@
+0 @I9@ INDI
+1 _UID d785e3cb-6d47-4b3e-b822-c13469f82afd
+1 NAME василий григорьевич /Степанов/
+2 GIVN василий григорьевич
+1 SEX M
+1 NOTE Дата рождения __.__.1914 Место рождения РФ, Смоленская область, Монастырщинский район, деревня Темники Место призыва 
+2 CONC Монастырщинский РВК, Смоленская обл., Монастырщинский р-н Дата призыва 31.05.1941 Воинское звание красноармеец ; рядовой Воин
+2 CONC ская часть п/я 202 2 б-н
+2 CONT пропал без вести декабрь 1943
+1 BIRT
+2 DATE 1914
+2 _UID d821081f-3f5d-4349-8c21-7d39f97f97f3
+1 FAMC @F8@
+0 @I10@ INDI
+1 _UID 2ac35325-4387-4c31-9823-d601373ce370
+1 NAME мартин /Семенов/
+2 GIVN мартин
+1 SEX M
+1 BIRT
+2 _UID 7a243c60-cb7f-434d-87df-901b18fa7635
+1 FAMC @F15@
+1 FAMS @F2@
+0 @I11@ INDI
+1 _UID cb5395f4-1db4-4e4c-9929-6ed2aed26f42
+1 NAME олег анатольевич /Николаев/
+2 GIVN олег анатольевич
+1 SEX M
+1 BIRT
+2 DATE 15 MAR 1983
+2 _UID 2f011b67-2e11-432e-b041-f86bf7f95df8
+1 FAMC @F4@
+1 FAMS @F3@
+1 FAMS @F16@
+0 @I12@ INDI
+1 _UID dde26145-00cb-44b3-8701-03c4285c6af9
+1 NAME анатолий владимирович /Николаев/
+2 GIVN анатолий владимирович
+1 SEX M
+1 BIRT
+2 DATE 28 JUL 1955
+2 _UID 2d0549c2-795d-46ac-8642-fc616c38d35f
+1 FAMC @F5@
+1 FAMS @F4@
+0 @I13@ INDI
+1 _UID 17f7211b-15d4-4eac-b774-cf9540637604
+1 NAME владимир сафонович /Николаев/
+2 GIVN владимир сафонович
+1 SEX M
+1 NOTE учитель истории, директор школы
+1 BIRT
+2 DATE 14 OCT 1930
+2 _UID 79942fe2-61b1-4d6f-9c30-6c8d0f26ca04
+1 FAMC @F6@
+1 FAMS @F5@
+0 @I14@ INDI
+1 _UID d55b759f-a3b5-4f59-80c3-c72487f378c8
+1 NAME вера григорьевна /Николаева Дев Степанова/
+2 GIVN вера григорьевна
+2 _MARNM Николаева Дев Степанова
+1 SEX F
+1 NOTE учитель математики, физики, астрономии
+1 BIRT
+2 DATE 26 FEB 1926
+2 _UID 0ebc3718-733a-461a-94aa-44d41be426b4
+1 DEAT
+2 DATE 4 MAR 2026
+2 _UID dc7b8c70-d88e-4fbf-9fcc-55efe4a8701d
+1 FAMC @F8@
+1 FAMS @F5@
+0 @I15@ INDI
+1 _UID 4689ead9-b209-40aa-abc2-f7252e56d5b3
+1 NAME татьяна николаевна /Николаева/
+2 GIVN татьяна николаевна
+2 _MARNM Николаева
+1 SEX F
+1 BIRT
+2 DATE 24 MAY 1957
+2 _UID 2ac122d5-4e45-432b-82b9-b21b8e7b2b00
+1 FAMC @F9@
+1 FAMS @F4@
+0 @I16@ INDI
+1 _UID 174af16d-6439-48c4-8283-b28dcd842c9a
+1 NAME сафон климович /Николаев/
+2 GIVN сафон климович
+1 SEX M
+1 NOTE жил в смоленской области хиславичский р. деревня шашки
+1 BIRT
+2 DATE ABT 1905
+2 _UID 071625db-8477-48ab-b69d-df35290d801f
+1 DEAT
+2 _UID a971abc3-4fa2-43a3-8d6b-4e68da81d767
+1 FAMC @F7@
+1 FAMS @F6@
+0 @I17@ INDI
+1 _UID 3271ce08-896a-496f-ad93-0f61d48ce7d0
+1 NAME климентий луппов(лукич) /Тихаренков/
+2 GIVN климентий луппов(лукич)
+1 SEX M
+1 NOTE упал со стройки, отбил печень, жил в деревне шашки хиславичского района смоленской области
+1 BIRT
+2 DATE ABT 1874
+2 _UID 49c1420b-7353-4324-9df9-93707e819cf9
+1 DEAT
+2 CAUS упал со стройки, отбил печень
+2 _UID f1ad2237-810f-4c0e-9a32-ca439b7e914c
+1 FAMC @F17@
+1 FAMS @F7@
+0 @I18@ INDI
+1 _UID d50889c6-4fdb-44f3-bf68-367056e7edf6
+1 NAME анна петровна /Николаева/
+2 GIVN анна петровна
+2 _MARNM Николаева
+1 SEX F
+1 BIRT
+2 DATE 1909
+2 _UID 4eb82ad7-0875-4073-983d-583c2f133db4
+1 DEAT
+2 DATE 1993
+2 _UID 14390419-0d40-41b6-83ee-de9ed3204be2
+1 FAMC @F12@
+1 FAMS @F6@
+0 @I19@ INDI
+1 _UID bde8c087-5a27-40be-bef0-fdc29d240c44
+1 NAME евгения /Степанова/
+2 GIVN евгения
+2 _MARNM Степанова
+1 SEX F
+1 BIRT
+2 DATE 1891
+2 _UID 308d0621-6142-4ee1-bb89-23b97570a298
+1 FAMS @F8@
+0 @I20@ INDI
+1 _UID a516d140-3795-4605-81e3-a90675ac6a94
+1 NAME григорий михайлович /Степанов/
+2 GIVN григорий михайлович
+1 SEX M
+1 BIRT
+2 DATE 1892
+2 _UID bec3df71-5428-4121-b416-687c57adb55a
+1 DEAT
+2 _UID 2b1e4f0d-cf1b-4c0e-b084-8e5057df3a96
+1 FAMC @F18@
+1 FAMS @F8@
+0 @I21@ INDI
+1 _UID 95525c9b-579b-4952-adb3-e5ac0a9d1955
+1 NAME екатерина васильевна /Прохорова Тренина/
+2 GIVN екатерина васильевна
+2 _MARNM Прохорова Тренина
+1 SEX F
+1 BIRT
+2 DATE 19 OCT 1922
+2 _UID abd13440-b6dd-4229-bb1e-5bf827904b27
+1 FAMC @F11@
+1 FAMS @F9@
+0 @I22@ INDI
+1 _UID 8adc86d2-2ba3-4057-b4ec-a07d0ff80848
+1 NAME николай петрович /Прохоров/
+2 GIVN николай петрович
+1 SEX M
+1 BIRT
+2 DATE 20 NOV 1914
+2 _UID c1252ae6-eb9a-4439-bdad-2dfc31a9faea
+1 FAMC @F10@
+1 FAMS @F9@
+0 @I23@ INDI
+1 _UID ab2c5b7c-f1af-4f1f-b9e3-d69ae3484684
+1 NAME петр иванович /Прохоров/
+2 GIVN петр иванович
+1 SEX M
+1 NOTE ПРОХОРОВ Петр Иванович. род. 1891, д.Пивоварово Судогодского р-на. Проживал там же. Крестьянин. Арестован 15.08.1937. 
+2 CONC Осужден к расстрелу. возможно похоронен  Балинское кладбище, с той же деревни был еще арестован ПРОХОРОВ Дмитрий Алексеевич,
+2 CONC род. 1898, д. Пивоварово Судогодского р-на. Проживал там же. Крестьянин. Арестован 11.09.1937. Осужден к расстрелу.
+1 BIRT
+2 DATE 1891
+2 _UID 4735c2bf-8bca-4f44-8ed8-c0dda79bca05
+1 FAMC @F19@
+1 FAMS @F10@
+0 @I24@ INDI
+1 _UID 69177473-554f-47e1-8887-02d23cf3da08
+1 NAME василий терентьевич /Тренин/
+2 GIVN василий терентьевич
+1 SEX M
+1 NOTE должность: водолаз;				место службы: команда учебного судна «Двина»;				награждение: Георгиевская медаль № 596327;
+2 CONC упоминался приказ командующего 10-й армией № 668 от 15 мая 1916 года.
+1 BIRT
+2 DATE ABT 1872
+2 _UID fc15b14b-2539-4a02-ac87-434babc49c87
+1 FAMC @F20@
+1 FAMS @F11@
+0 @I25@ INDI
+1 _UID 9acd6fce-c20d-47d1-9c22-e72161a9fee6
+1 NAME александра /Тренина/
+2 GIVN александра
+2 _MARNM Тренина
+1 SEX F
+1 BIRT
+2 _UID 6f9f3ae3-b6f0-4f1b-a116-b3f69658077f
+1 FAMS @F11@
+0 @I26@ INDI
+1 _UID 78d3dee6-baa8-4c37-b8ca-51531829babb
+1 NAME максим олегович /Николаев/
+2 GIVN максим олегович
+1 SEX M
+1 BIRT
+2 DATE 27 DEC 2017
+2 _UID 04ff1ccb-2ab2-4540-bae2-ced812f68dcc
+1 FAMC @F16@
+0 @I27@ INDI
+1 _UID eeb41de9-0ee8-43c4-ac23-3e53ce9ae5f1
+1 NAME анна владимировна /Митченкова/
+2 GIVN анна владимировна
+2 _MARNM Митченкова
+1 SEX F
+1 BIRT
+2 DATE 6 JUL 1982
+2 _UID 51cfb36e-8117-4e0a-8865-65e0edb05581
+1 FAMC @F21@
+1 FAMS @F3@
+0 @I28@ INDI
+1 _UID 90088cce-024c-4259-a987-668d800f138c
+1 NAME иван /Прохоров/
+2 GIVN иван
+1 SEX M
+1 BIRT
+2 _UID c6ff4151-2f3f-4cf2-a003-6aae275ca3c8
+1 FAMS @F19@
+0 @I29@ INDI
+1 _UID fa17f7b3-45ce-40bf-8e95-129af3ce5203
+1 NAME евдокия /Прохорова/
+2 GIVN евдокия
+2 _MARNM Прохорова
+1 SEX F
+1 BIRT
+2 _UID f61d810b-c8b7-45bc-b14d-50b76c9059ac
+1 FAMS @F10@
+0 @I30@ INDI
+1 _UID 861b3342-60ee-4dfa-8acb-f1e42d7db86e
+1 NAME валентина анатольевна /Митченкова/
+2 GIVN валентина анатольевна
+2 _MARNM Митченкова
+1 SEX F
+1 BIRT
+2 _UID 3d28f86a-e670-47e5-b674-7bf8bfee8024
+1 FAMS @F21@
+0 @I31@ INDI
+1 _UID fc32ca7a-6443-4f35-89af-c2794d4d4ec6
+1 NAME михаил /Степанов/
+2 GIVN михаил
+1 SEX M
+1 BIRT
+2 _UID 2bf30ef7-a713-462b-81b8-fe101f76713b
+1 FAMS @F18@
+0 @I32@ INDI
+1 _UID d26f6a6a-4efb-46e8-b057-6135d2c9cf69
+1 NAME терентий /Тренин/
+2 GIVN терентий
+1 SEX M
+1 BIRT
+2 _UID 0e334722-6835-45ff-83d3-9d9c0c214149
+1 FAMS @F20@
+0 @I33@ INDI
+1 _UID 1f6ac095-b710-4d79-a955-05daa2db9fbc
+1 NAME луппа /Николаев/
+2 GIVN луппа
+1 SEX M
+1 NOTE в старости ослеп
+1 BIRT
+2 DATE ABT 1847
+2 _UID aa80672f-8f43-4520-ba4f-83db660b2643
+1 DEAT
+2 CAUS в старости ослеп
+2 _UID 246482d0-f0d5-467e-a7e6-2a22d5e21896
+1 FAMS @F1@
+1 FAMS @F17@
+0 @I34@ INDI
+1 _UID a3f4fd87-c2d4-4a9e-9b8b-36a759885f30
+1 NAME Плакунида даниловна /Алексинкова Алексенкова/
+2 GIVN Плакунида даниловна
+2 _MARNM Алексинкова Алексенкова
+1 SEX F
+1 NOTE умерла от испанки в 1915-16г
+1 BIRT
+2 _UID 86f4982c-9025-47f7-8b91-18bdad548adb
+1 FAMC @F15@
+1 FAMS @F12@
+0 @I35@ INDI
+1 _UID c7f026c5-aec0-4d5e-a463-08985786de85
+1 NAME петр кузьмич /Алексинков/
+2 GIVN петр кузьмич
+1 SEX M
+1 NOTE погиб в немецком плену (жил в д Печерск Хиславичского района
+1 BIRT
+2 _UID 30e3f515-4f2e-4782-ab45-f3906740d24e
+1 FAMC @F22@
+1 FAMS @F12@
+0 @I36@ INDI
+1 _UID 1bddb17a-5c4b-4498-adfc-62dd026d30e9
+1 NAME кузьма /Алексинков/
+2 GIVN кузьма
+1 SEX M
+1 BIRT
+2 _UID 192d8410-5e63-4280-9861-9061574214ff
+1 FAMS @F22@
+0 @I37@ INDI
+1 _UID 41d1bcd9-27f2-4d58-959a-a4f218399761
+1 NAME михаль кузьмич /Алексинков/
+2 GIVN михаль кузьмич
+1 SEX M
+1 BIRT
+2 _UID 726efbd6-6527-493c-ac1d-17455ad2589d
+1 FAMC @F22@
+0 @I38@ INDI
+1 _UID eaf581eb-9d73-480a-a93f-16ed379ad8ca
+1 NAME Екатерина Сафоновна /Николаева/
+2 GIVN Екатерина Сафоновна
+2 _MARNM Николаева
+1 SEX F
+1 NOTE Жила в деревне шашки хиславичского района смоленской области
+1 BIRT
+2 DATE ABT 1877
+2 _UID 715dde15-6e17-4d14-a4d1-7c14cd4e3fee
+1 FAMC @F14@
+1 FAMS @F7@
+0 @I39@ INDI
+1 _UID ed17bbc3-22f4-4f9c-8816-112cf3cec092
+1 NAME Ануфрий Климович /Николаев/
+2 GIVN Ануфрий Климович
+1 SEX M
+1 NOTE рядовой Николаев Ануфрий Климович (Климентьевич)	(1906-17.02.1945)	Место рождения или адрес места жительства:	Смоленск
+2 CONC ая обл., Хиславичский р-н, д. Шаши
+2 CONT Партийность:
+2 CONT беспартийный
+2 CONT Дата и место призыва:
+2 CONT 26.06.1941, Хиславичский РВК, Смоленская о
+2 CONC бл., Хиславичский р-н
+2 CONT Последнее место службы:
+2 CONT 882-й стрелковый Краснознаменный орденов Кутузова 3-й степени и Александра Невс
+2 CONC кого полк
+2 CONT 290-я стрелковая Могилёвская Краснознаменная орденов Суворова и Кутузова дивизия
+2 CONT Должность (специальность):
+2 CONT стрелок
+2 CONC Причина выбытия:
+2 CONT убит в бою
+2 CONT Первичное захоронение (место выбытия):
+2 CONT Польша, Мельзак - Пененжно (к БМ Бранево)
+2 CONT Архивные источн
+2 CONC ики о прохождении службы, выбытии и увековечении памяти (ОБД Мемориал):
+2 CONT www.obd-memorial.ru/html/info.htm?id=4941604
+2 CONT 
+2 CONT www.obd
+2 CONC -memorial.ru/html/info.htm?id=401231642
+2 CONT 
+2 CONT Наградные документы СССР:
+2 CONT podvignaroda.ru/?id=20206273
+1 BIRT
+2 DATE 1906
+2 _UID 0d3c1482-9d3b-4579-b01a-47bc11a00541
+1 DEAT
+2 CAUS Погиб в бою ВОВ Похоронен: г. Мельск, В. Пруссия.
+2 DATE 17 FEB 1945
+2 _UID 4740503f-00eb-4752-b677-32297d05ae35
+1 FAMC @F7@
+1 FAMS @F13@
+0 @I40@ INDI
+1 _UID c02a6623-7237-48c7-8228-59ef56cea6dd
+1 NAME Алексей Климович /Николаев/
+2 GIVN Алексей Климович
+1 SEX M
+1 NOTE Родился: 1918 г., д. Шашки Хиславичского р-на. Пропал без вести в декабре 1943 г. п/п 849 ч 297	https://pamyat-naroda.
+2 CONC ru/heroes/memorial-chelovek_dopolnitelnoe_donesenie8484480/
+2 CONT воевал с финами 1939-1940
+1 BIRT
+2 DATE 10 FEB 1918
+2 NOTE Родился: 1918 г., д. Шашки Хиславичского р-на. Пропал без вести в декабре 1943 г.
+2 _UID b634e89f-7d64-4213-9b7d-6cbcb39dd75c
+1 DEAT
+2 CAUS Родился: 1918 г., д. Шашки Хиславичского р-на. Пропал без вести в декабре 1943 г.
+2 DATE DEC 1943
+2 _UID 8e19c145-b8b9-482f-aaa9-8bed569c25b7
+1 FAMC @F7@
+0 @I41@ INDI
+1 _UID 5cb8059f-0bfb-4525-b38e-2d15424ea79a
+1 NAME Иван Климович /Николаев/
+2 GIVN Иван Климович
+1 SEX M
+1 NOTE Скитался по тюрьмам, отец устроил на работу продавцом, заворовался опять тюрьма.
+1 BIRT
+2 DATE 1 JUN 1915
+2 NOTE Скитался по тюрьмам, отец устроил продавцом, заворовался опять сел
+2 _UID b0e50ad5-511d-4fbd-81c0-29c4b6e5e7ee
+1 DEAT
+2 _UID f7f7618d-bf9f-41cf-ad65-3d9c59cb2470
+1 FAMC @F7@
+0 @I42@ INDI
+1 _UID 8cef54ef-50c0-4f09-9dc5-10ddb0b2af75
+1 NAME Ефросинья Климовна /Николаева/
+2 GIVN Ефросинья Климовна
+2 _MARNM Николаева
+1 SEX F
+1 NOTE Жила в шашках хиславичского р смоленской обл, ( оратор ) старшая дочь
+1 BIRT
+2 DATE ABT 1895
+2 NOTE В деревне шашках оратор старшая сестра
+2 _UID 21ba5c0e-f455-4a08-9b4a-1b8c2a2ad71b
+1 DEAT
+2 _UID 6949d551-81ae-472b-8ffe-25770242feb5
+1 FAMC @F7@
+1 FAMS @F23@
+0 @I43@ INDI
+1 _UID affe9815-00b7-4ccc-aadc-8657fea3dcc0
+1 NAME Ксения Климовна /Николаева/
+2 GIVN Ксения Климовна
+2 _MARNM Николаева
+1 SEX F
+1 NOTE Пережила блокаду Ленинграда ВОВ
+1 BIRT
+2 NOTE Пережила блокаду Ленинграда
+2 _UID a4405512-af9a-4b7e-aecf-f76dc0261610
+1 DEAT
+2 _UID 0f655786-3f02-4748-b71c-f8fa9a2f3d57
+1 FAMC @F7@
+1 FAMS @F24@
+0 @I44@ INDI
+1 _UID 2a0f7225-90d2-42eb-a72e-c8572364b743
+1 NAME Соня //
+2 GIVN Соня
+1 SEX F
+1 BIRT
+2 _UID 5ce1363d-2f97-43f9-b11c-4f4208019af1
+1 DEAT
+2 _UID bbdbd5e9-ed89-4c68-ae97-e87cc66ac2d8
+1 FAMC @F23@
+0 @I45@ INDI
+1 _UID 549e5622-8ab7-4266-9024-8762cfd6afcc
+1 NAME Николай //
+2 GIVN Николай
+1 SEX M
+1 BIRT
+2 _UID 1981f423-2167-4e84-bed9-6bfdd87c9ff3
+1 FAMC @F23@
+0 @I46@ INDI
+1 _UID 046b3783-34b0-4869-b507-6e68f7cccdad
+1 NAME Василий //
+2 GIVN Василий
+1 SEX M
+1 BIRT
+2 _UID 495cf171-05b7-4107-babc-ee3eef0d1ec2
+1 FAMC @F23@
+0 @I47@ INDI
+1 _UID 1b843d2b-fa38-47ea-bb9d-7ce3986c47b7
+1 NAME Семен //
+2 GIVN Семен
+1 SEX M
+1 BIRT
+2 _UID 84b699b4-a3b1-43fb-9fea-491fe6b984af
+1 FAMC @F23@
+0 @I48@ INDI
+1 _UID a91a20a1-dbe1-47c7-b517-25d8c9fb92d9
+1 NAME Галя //
+2 GIVN Галя
+1 SEX F
+1 BIRT
+2 _UID 400cceb7-9433-40f0-a964-17e9e8304909
+1 FAMC @F24@
+0 @I49@ INDI
+1 _UID cc68c0cc-d642-425d-bcc3-c2704dd8ec96
+1 NAME Роман Климович /Николаев/
+2 GIVN Роман Климович
+1 SEX M
+1 NOTE старший сын клима
+1 BIRT
+2 DATE ABT 1896
+2 NOTE Старший брат был мельником в хиславичах
+2 _UID 08651eae-cc7d-4bdc-990c-775da9e34fdf
+1 DEAT
+2 _UID bf10ef61-dc40-4b6a-b511-e39faa300ad9
+1 FAMC @F7@
+1 FAMS @F25@
+0 @I50@ INDI
+1 _UID f9fc8d2c-d7f9-4a2a-bd5d-2f1b2c985f10
+1 NAME Тихон Романович /Николаев/
+2 GIVN Тихон Романович
+1 SEX M
+1 BIRT
+2 _UID 92509120-26f8-4d74-ab40-d94ec007e440
+1 DEAT
+2 _UID a0918999-6258-421f-82e8-5d42f3bf501c
+1 FAMC @F25@
+0 @I51@ INDI
+1 _UID daafcdbc-e853-4f49-8235-58949a0d342d
+1 NAME Данил /Семенов/
+2 GIVN Данил
+1 SEX M
+1 BIRT
+2 _UID c3fd0505-2539-4364-a71e-b38dcbc5113b
+1 FAMS @F15@
+0 @I52@ INDI
+1 _UID 29cef9fd-ac79-4117-b2b1-6f1eb652e2e2
+1 NAME Марфа Алексеевна /Николаева/
+2 GIVN Марфа Алексеевна
+2 _MARNM Николаева
+1 SEX F
+1 BIRT
+2 _UID b1bf256d-ac64-45e1-a2c4-8b7fabc93b32
+1 FAMS @F13@
+0 @I53@ INDI
+1 _UID 260b4fc2-85e1-4231-90ac-f9c9a6755431
+1 NAME Игнат Климович /Николаев/
+2 GIVN Игнат Климович
+1 SEX M
+1 NOTE служил рядовым в 91-м стрелковом полку с июня по август 1941 года. С августа 1941 года по май 1945 года находился в не
+2 CONC мецком плену, в дальнейшем умер от рака
+1 BIRT
+2 DATE 1910
+2 _UID 87283007-ff09-4ed0-932a-230af87773f7
+1 DEAT
+2 _UID bf075635-a954-4b41-8ad9-d181b026b64c
+1 FAMC @F7@
+1 FAMS @F26@
+0 @I54@ INDI
+1 _UID 411ae07c-d2eb-4939-8332-b9fbfbd2f982
+1 NAME Николай Игнатьевич /Николаев/
+2 GIVN Николай Игнатьевич
+1 SEX M
+1 BIRT
+2 _UID e129fcac-e485-4f8f-a7ae-24412fd5d255
+1 DEAT
+2 _UID 32eea213-8ecf-4013-ab48-4dc30550e7e3
+1 FAMC @F26@
+0 @I55@ INDI
+1 _UID e37543a9-c238-435b-b48f-7ceb51ab4add
+1 NAME Тамара Игнатьевна /Николаева/
+2 GIVN Тамара Игнатьевна
+2 _MARNM Николаева
+1 SEX F
+1 BIRT
+2 _UID 8f89ffee-1adb-4b15-8572-a0cfc68c56e3
+1 FAMC @F26@
+0 @I56@ INDI
+1 _UID 9040a9b1-0e0f-46a0-a038-bb03366e3dfd
+1 NAME емельян климович /Николаев/
+2 GIVN емельян климович
+1 SEX M
+1 NOTE Был немым, уважал мать.
+1 BIRT
+2 _UID f9c96728-3a45-461e-a6fa-83bc5a51beeb
+1 DEAT
+2 _UID 00ee4dfb-0a0c-4566-a225-b324904f607c
+1 FAMC @F7@
+1 FAMS @F27@
+0 @I57@ INDI
+1 _UID 60781500-47e5-4097-b518-ea754a69a5ba
+1 NAME николай емельянович /Николаев/
+2 GIVN николай емельянович
+1 SEX M
+1 BIRT
+2 _UID cdf3c56e-5030-4c25-bf00-36b48a5f1f59
+1 DEAT
+2 _UID 1c09363d-8feb-47de-9dde-2f70c91eeb87
+1 FAMC @F27@
+0 @I58@ INDI
+1 _UID 514b6e78-353a-4aa2-9252-4eeb1a2fcc5d
+1 NAME анатолий емельянович /Николаев/
+2 GIVN анатолий емельянович
+1 SEX M
+1 BIRT
+2 _UID e4635336-ed24-4437-b7c4-25e13b6b1271
+1 DEAT
+2 _UID abb3c09e-0e19-4c96-8caa-782678f5de40
+1 FAMC @F27@
+0 @F1@ FAM
+1 HUSB @I33@
+1 WIFE @I3@
+1 MARR
+2 _UID a1edb1a1-80b6-42f4-a589-cd85d883920a
+0 @F2@ FAM
+1 HUSB @I10@
+1 WIFE @I6@
+1 MARR
+2 _UID 7f7835e7-40e6-47ba-9c6e-7b7b6fa6eaf6
+1 CHIL @I2@
+1 CHIL @I5@
+0 @F3@ FAM
+1 HUSB @I11@
+1 WIFE @I27@
+1 MARR
+2 _UID 18c51406-2dba-4596-94df-f1f63735905c
+0 @F4@ FAM
+1 HUSB @I12@
+1 WIFE @I15@
+1 MARR
+2 _UID 21fe16fe-15ff-4ab1-bc6f-e7bc29a1a02a
+1 CHIL @I11@
+0 @F5@ FAM
+1 HUSB @I13@
+1 WIFE @I14@
+1 MARR
+2 _UID a55f5a37-b503-47e3-ad1b-259d734c770d
+1 CHIL @I12@
+0 @F6@ FAM
+1 HUSB @I16@
+1 WIFE @I18@
+1 MARR
+2 _UID 6a6b4e2e-e822-46c7-9619-d825ed2f4172
+1 CHIL @I13@
+0 @F7@ FAM
+1 HUSB @I17@
+1 WIFE @I38@
+1 MARR
+2 _UID ddc1e0ed-b2aa-40e3-9b7e-8fe1bd18e308
+1 CHIL @I16@
+1 CHIL @I39@
+1 CHIL @I40@
+1 CHIL @I41@
+1 CHIL @I42@
+1 CHIL @I43@
+1 CHIL @I49@
+1 CHIL @I53@
+1 CHIL @I56@
+0 @F8@ FAM
+1 HUSB @I20@
+1 WIFE @I19@
+1 MARR
+2 _UID f9b6cbae-4619-4aa8-b043-dd19191a791f
+1 CHIL @I7@
+1 CHIL @I8@
+1 CHIL @I9@
+1 CHIL @I14@
+0 @F9@ FAM
+1 HUSB @I22@
+1 WIFE @I21@
+1 MARR
+2 _UID 8d6ce6a3-ded6-427a-a36c-5aad62f3522a
+1 CHIL @I15@
+0 @F10@ FAM
+1 HUSB @I23@
+1 WIFE @I29@
+1 MARR
+2 _UID d5d81c4d-cd1c-4b19-ab63-a0728abce9b0
+1 CHIL @I22@
+0 @F11@ FAM
+1 HUSB @I24@
+1 WIFE @I25@
+1 MARR
+2 _UID ef8aac4a-3e91-4d29-916b-4ba0ec287553
+1 CHIL @I21@
+0 @F12@ FAM
+1 HUSB @I35@
+1 WIFE @I34@
+1 MARR
+2 _UID a1dc9108-b0aa-471e-8aaf-9c2d082f730c
+1 CHIL @I18@
+0 @F13@ FAM
+1 HUSB @I39@
+1 WIFE @I52@
+1 MARR
+2 _UID f4f6be94-ddc8-4e31-ae12-2ab1319669ab
+1 CHIL @I1@
+0 @F14@ FAM
+1 HUSB @I4@
+1 CHIL @I38@
+0 @F15@ FAM
+1 HUSB @I51@
+1 CHIL @I10@
+1 CHIL @I34@
+0 @F16@ FAM
+1 HUSB @I11@
+1 CHIL @I26@
+0 @F17@ FAM
+1 HUSB @I33@
+1 CHIL @I17@
+0 @F18@ FAM
+1 HUSB @I31@
+1 CHIL @I20@
+0 @F19@ FAM
+1 HUSB @I28@
+1 CHIL @I23@
+0 @F20@ FAM
+1 HUSB @I32@
+1 CHIL @I24@
+0 @F21@ FAM
+1 WIFE @I30@
+1 CHIL @I27@
+0 @F22@ FAM
+1 HUSB @I36@
+1 CHIL @I35@
+1 CHIL @I37@
+0 @F23@ FAM
+1 WIFE @I42@
+1 CHIL @I44@
+1 CHIL @I45@
+1 CHIL @I46@
+1 CHIL @I47@
+0 @F24@ FAM
+1 WIFE @I43@
+1 CHIL @I48@
+0 @F25@ FAM
+1 HUSB @I49@
+1 CHIL @I50@
+0 @F26@ FAM
+1 HUSB @I53@
+1 CHIL @I54@
+1 CHIL @I55@
+0 @F27@ FAM
+1 HUSB @I56@
+1 CHIL @I57@
+1 CHIL @I58@
+0 TRLR
